@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx shadcn@latest add form popover calendar)",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "PowerShell(winget install --id Git.Git -e --source winget --accept-source-agreements --accept-package-agreements --scope user)",
+      "PowerShell($gitPath = \"$env:LOCALAPPDATA\\\\Programs\\\\Git\\\\cmd\"; if \\(Test-Path \"$gitPath\\\\git.exe\"\\) { $env:Path = \"$gitPath;$env:Path\"; \"Git no PATH user\" } elseif \\(Test-Path \"C:\\\\Program Files\\\\Git\\\\cmd\\\\git.exe\"\\) { $env:Path = \"C:\\\\Program Files\\\\Git\\\\cmd;$env:Path\"; \"Git no Program Files\" }; git --version)",
+      "PowerShell($env:Path = \"C:\\\\Program Files\\\\Git\\\\cmd;$env:Path\"; \"user.name: \" + \\(git config --global user.name\\); \"user.email: \" + \\(git config --global user.email\\))"
+    ]
+  }
+}
